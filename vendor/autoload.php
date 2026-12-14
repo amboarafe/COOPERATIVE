@@ -18,5 +18,6 @@ if (PHP_VERSION_ID < 50600) {
 }
 
 require_once __DIR__ . '/composer/autoload_real.php';
-
+require_once __DIR__ . '/../models/PanneModel.php';
+require_once __DIR__ . '/../controllers/PanneController.php';
 return ComposerAutoloaderInitf1b5962530fa19feabf2bbeeb68fcb49::getLoader();
