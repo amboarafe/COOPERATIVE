@@ -54,16 +54,16 @@
 
 ## 1. Conception de la base de données
 
-| ✔   | Tâche                                                                                              | Qui | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------------------------------- | --- | ------- | -------- |
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |     | À faire |          |
-| [ ] | Modèle conceptuel de données (MCD) dessiné                                                         |     | À faire |          |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             |     | À faire |          |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |     | À faire |          |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |     | À faire |          |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |     | À faire |          |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              |     | À faire |          |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |     | À faire |          |
+| ✔    | Tâche                                                                                              | Qui       | Statut  | Remarque |
+| ---- | -------------------------------------------------------------------------------------------------- | --------- | ------- | -------- |
+| [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | etu004842 | À faire |          |
+| [ ]  | Modèle conceptuel de données (MCD) dessiné                                                         |           | À faire |          |
+| [ ]  | Modèle logique de données (MLD) rédigé                                                             |           | À faire |          |
+| [ ]  | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |           | À faire |          |
+| [ ]  | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |           | À faire |          |
+| [ ]  | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |           | À faire |          |
+| [ ]  | Table des pannes de moto (date de début, date de fin)                                              |           | À faire |          |
+| [ ]  | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |           | À faire |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 

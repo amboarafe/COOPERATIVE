@@ -13,4 +13,51 @@ RG11 : Le versement d'un livreur pour une journée = total des recettes de la mo
 RG12 : Le livreur gagne 25 % du versement si celui-ci est supérieur ou égal au versement minimum, et 8 % s'il est inférieur.
 RG13 : Les pourcentages (25 % et 8 %) et les versements minimums sont modifiables. Chaque valeur est conservée avec sa date d'effet, donc le salaire d'un jour passé se calcule avec les valeurs en vigueur ce jour-là;
 
+2.MCD
+ ┌─────────────────┐                              ┌──────────────┐
+ │      MOTO       │                              │   LIVREUR    │
+ │─────────────────│                              │──────────────│
+ │ id_moto         │                              │ id_livreur   │
+ │ immatriculation │                              │ nom          │
+ └──┬─────┬─────┬──┘                              └──────┬───────┘
+    │0,n  │0,n  │0,n                                     │0,n
+(EFFECTUER)│  (AVOIR_VM)                              (CONDUIRE)
+    │1,1  │ (SUBIR_PANNE)                                │1,1
+    │     │     │                                        │
+    │     │     └──────────────┐   ┌─────────────────────┘
+    │     │                    │   │
+    │     │             ┌──────┴───┴─────────┐
+    │     │             │      TOURNEE       │
+    │     │             │────────────────────│
+    │     │             │ id_tournee         │
+    │     │             │ debut              │
+    │     │             │ fin                │
+    │     │             │ recette            │
+    │     │             │ carburant          │
+    │     │             └────┬──────────┬────┘
+    │     │                  │1,1       │1,1
+    │     │              (PARTIR_DE) (ALLER_VERS)
+    │     │                  │0,n       │0,n
+    │     │             ┌────┴───┐  ┌───┴─────┐
+    │     │             │ DEPOT  │  │  ZONE   │
+    │     │             │────────│  │─────────│
+    │     │             │id_depot│  │id_zone  │
+    │     │             │nom     │  │nom      │
+    │     │             └───┬────┘  └────┬────┘
+    │     │                 │0,n         │0,n
+    │     │                 └─(DISTANCE)─┘
+    │     │                    km  (association porteuse)
+    │     │
+    │     ├─(SUBIR_PANNE)─1,1── PANNE (id_panne, date_debut, date_fin)
+    │     └─(AVOIR_VM)────1,1── VERSEMENT_MINIMUM (id_vm, montant, date_effet)
+    │
+    └─ (EFFECUTER) vers TOURNEE (cf. haut)
 
+ ┌─────────────────────────────┐
+ │       TAUX_SALAIRE          │   (entité autonome, sans lien)
+ │─────────────────────────────│
+ │ id_taux                     │
+ │ taux_haut  (25 %)           │
+ │ taux_bas   (8 %)            │
+ │ date_effet                  │
+ └─────────────────────────────┘
