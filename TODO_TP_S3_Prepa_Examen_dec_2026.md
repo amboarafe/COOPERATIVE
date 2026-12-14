@@ -57,12 +57,12 @@
 | ✔    | Tâche                                                                                              | Qui       | Statut  | Remarque |
 | ---- | -------------------------------------------------------------------------------------------------- | --------- | ------- | -------- |
 | [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | etu004842 | À faire |          |
-| [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | etu004842 | À faire |          |
-| [x ] | Modèle logique de données (MLD) rédigé                                                             | etu004842 | À faire |          |
-| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | etu004842 | À faire |          |
-| [ x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | etu004842 | À faire |          |
-| [ x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | etu004842 | À faire |          |
-| [ ]  | Table des pannes de moto (date de début, date de fin)                                              |           | À faire |          |
+| [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | etu004842 | fini    |          |
+| [x ] | Modèle logique de données (MLD) rédigé                                                             | etu004842 | fini    |          |
+| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | etu004842 | fini    |          |
+| [ x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | etu004842 | fini    |          |
+| [ x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | etu004842 | fini    |          |
+| [ x] | Table des pannes de moto (date de début, date de fin)                                              | etu004842 | fini    |          |
 | [ ]  | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |           | À faire |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.

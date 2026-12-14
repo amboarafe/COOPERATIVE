@@ -43,3 +43,12 @@ CREATE TABLE tournee (
     FOREIGN KEY (trajet_id) REFERENCES trajet(id),
     CHECK (date_fin > date_debut)
 );
+
+CREATE TABLE panne (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    moto_id INT NOT NULL,
+    date_debut DATE NOT NULL,
+    date_fin DATE NOT NULL,
+    FOREIGN KEY (moto_id) REFERENCES moto(id),
+    CHECK (date_fin >= date_debut)
+);
