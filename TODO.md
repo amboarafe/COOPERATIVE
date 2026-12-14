@@ -80,13 +80,13 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 3. Saisie des tournées
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| ✔    | Tâche                                                                                               | Qui       | Statut   | Remarque |
+| ---- | --------------------------------------------------------------------------------------------------- | --------- | -------- | -------- |
+| [ x] | Formulaire de saisie : date et heure de début                                                       | etu004752 | fini     |          |
+| [x ] | Formulaire de saisie : date et heure de fin                                                         | etu004752 | fini     |          |
+| [x ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                         | etu004752 | fini     |          |
+| [x ] | Formulaire de saisie : montant du carburant                                                         | etu004752 | fini     |          |
+| [ ]  | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | etu004752 | en cours |          |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
