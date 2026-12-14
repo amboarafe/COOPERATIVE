@@ -45,7 +45,7 @@
 
 | ✔    | Tâche                                                                      | Qui       | Statut | Remarque |
 | ---- | -------------------------------------------------------------------------- | --------- | ------ | -------- |
-| [ ]  | Dépôt Git créé et partagé avec l'enseignant                                |           |        |          |
+| [ x] | Dépôt Git créé et partagé avec l'enseignant                                | etu4842   |        |          |
 | [x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | etu004752 | fini   |          |
 | [ x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | etu004752 | fini   |          |
 | [x ] | Connexion à la base configurée et testée                                   | etu004752 | fini   |          |
@@ -58,8 +58,8 @@
 | ---- | -------------------------------------------------------------------------------------------------- | --------- | ------- | -------- |
 | [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | etu004842 | À faire |          |
 | [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | etu004842 | À faire |          |
-| [ ]  | Modèle logique de données (MLD) rédigé                                                             |           | À faire |          |
-| [ ]  | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |           | À faire |          |
+| [x ] | Modèle logique de données (MLD) rédigé                                                             | etu004842 | À faire |          |
+| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | etu004842 | À faire |          |
 | [ ]  | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |           | À faire |          |
 | [ ]  | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |           | À faire |          |
 | [ ]  | Table des pannes de moto (date de début, date de fin)                                              |           | À faire |          |
