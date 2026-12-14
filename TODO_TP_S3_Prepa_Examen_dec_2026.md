@@ -45,7 +45,7 @@
 
 | ✔    | Tâche                                                                      | Qui       | Statut | Remarque |
 | ---- | -------------------------------------------------------------------------- | --------- | ------ | -------- |
-| [ x] | Dépôt Git créé et partagé avec l'enseignant                                | etu4842   |        |          |
+| [ x] | Dépôt Git créé et partagé avec l'enseignant                                | etu004842 | fini   |          |
 | [x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | etu004752 | fini   |          |
 | [ x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | etu004752 | fini   |          |
 | [x ] | Connexion à la base configurée et testée                                   | etu004752 | fini   |          |
@@ -61,7 +61,7 @@
 | [x ] | Modèle logique de données (MLD) rédigé                                                             | etu004842 | À faire |          |
 | [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | etu004842 | À faire |          |
 | [ x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | etu004842 | À faire |          |
-| [ ]  | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |           | À faire |          |
+| [ x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | etu004842 | À faire |          |
 | [ ]  | Table des pannes de moto (date de début, date de fin)                                              |           | À faire |          |
 | [ ]  | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |           | À faire |          |
 
