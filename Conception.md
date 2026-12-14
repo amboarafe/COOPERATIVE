@@ -61,3 +61,15 @@ RG13 : Les pourcentages (25 % et 8 %) et les versements minimums sont modifiable
  │ taux_bas   (8 %)            │
  │ date_effet                  │
  └─────────────────────────────┘
+
+3.ajout du MLD:
+MOTO(id_moto, immatriculation)
+LIVREUR(id_livreur, nom)
+DEPOT(id_depot, nom)
+ZONE(id_zone, nom)
+DISTANCE(#id_depot, #id_zone, km)                    clé primaire = (id_depot, id_zone)
+TOURNEE(id_tournee, debut, fin, recette, carburant,
+        #id_moto, #id_livreur, #id_depot, #id_zone)  (id_depot, id_zone) référence DISTANCE
+PANNE(id_panne, date_debut, date_fin, #id_moto)
+VERSEMENT_MINIMUM(id_vm, montant, date_effet, #id_moto)
+TAUX_SALAIRE(id_taux, taux_haut, taux_bas, date_effet)
