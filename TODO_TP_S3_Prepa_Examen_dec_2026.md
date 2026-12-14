@@ -45,7 +45,7 @@
 
 | ✔    | Tâche                                                                      | Qui       | Statut | Remarque |
 | ---- | -------------------------------------------------------------------------- | --------- | ------ | -------- |
-| [ ]  | Dépôt Git créé et partagé avec l'enseignant                                |           |        |          |
+| [ x] | Dépôt Git créé et partagé avec l'enseignant                                | etu004842 | fini   |          |
 | [x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | etu004752 | fini   |          |
 | [ x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | etu004752 | fini   |          |
 | [x ] | Connexion à la base configurée et testée                                   | etu004752 | fini   |          |
@@ -54,16 +54,16 @@
 
 ## 1. Conception de la base de données
 
-| ✔   | Tâche                                                                                              | Qui | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------------------------------- | --- | ------- | -------- |
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |     | À faire |          |
-| [ ] | Modèle conceptuel de données (MCD) dessiné                                                         |     | À faire |          |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             |     | À faire |          |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |     | À faire |          |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |     | À faire |          |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |     | À faire |          |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              |     | À faire |          |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |     | À faire |          |
+| ✔    | Tâche                                                                                              | Qui       | Statut  | Remarque |
+| ---- | -------------------------------------------------------------------------------------------------- | --------- | ------- | -------- |
+| [x ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | etu004842 | À faire |          |
+| [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | etu004842 | fini    |          |
+| [x ] | Modèle logique de données (MLD) rédigé                                                             | etu004842 | fini    |          |
+| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | etu004842 | fini    |          |
+| [ x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | etu004842 | fini    |          |
+| [ x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | etu004842 | fini    |          |
+| [ x] | Table des pannes de moto (date de début, date de fin)                                              | etu004842 | fini    |          |
+| [x ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | etu004842 | fini    |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -90,27 +90,27 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 4. Requêtes : bénéfices et rentabilité
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | | À faire | |
-| [ ] | 1.b Colonne « montant recette » | | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| ✔   | Tâche                                                                      | Qui       | Statut   | Remarque |
+| --- | -------------------------------------------------------------------------- | --------- | -------- | -------- |
+| [ ] | 1. Liste par jour des motos et du livreur correspondant                    | etu004842 | en cours |          |
+| [ ] | 1.a Colonne « kilomètres effectués »                                       |           | À faire  |          |
+| [ ] | 1.b Colonne « montant recette »                                            |           | À faire  |          |
+| [ ] | 1.c Colonne « montant carburant »                                          |           | À faire  |          |
+| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant |           | À faire  |          |
+| [ ] | 3. Total du montant bénéfice par jour                                      |           | À faire  |          |
+| [ ] | 4. Tournées les plus rentables par jour                                    |           | À faire  |          |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
 ## 5. Pannes et disponibilité
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Saisie d'une période de panne pour une moto | | À faire | |
-| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | | À faire | |
-| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | | À faire | |
-| [ ] | Cas testé : panne à cheval sur deux mois | | À faire | |
-| [ ] | Résultats vérifiés à la main sur un exemple | | À faire | |
+| ✔   | Tâche                                                                                        | Qui | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------------------------- | --- | ------- | -------- |
+| [ ] | Saisie d'une période de panne pour une moto                                                  |     | À faire |          |
+| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date)                           |     | À faire |          |
+| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) |     | À faire |          |
+| [ ] | Cas testé : panne à cheval sur deux mois                                                     |     | À faire |          |
+| [ ] | Résultats vérifiés à la main sur un exemple                                                  |     | À faire |          |
 
 ## 6. Salaire des livreurs
 
